@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Page</title>
+    <link rel="stylesheet" href="css/main.css"/>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Rock, Paper, Scissors. Baby!</h1>
+        <button id = "buttPlayerName" type = "button" onclick="getPlayerName()">
+            What is your name?
+        </button>
+        <button id = "buttPlayGame" type = "button" onclick = "playGame()">
+            Are you ready for rock, paper, scissors?
+        </button>
+        <div id = "choices">
+            <button type ="button" onclick="playerChoice('rock')">Rock</button>
+            <button type ="button" onclick="playerChoice('paper')">Paper</button>
+            <button type ="button" onclick="playerChoice('scissors')">Scissors</button>
+        </div>
+        <table id = "history">
+            <thead>
+                <tr>
+                    <th>Game #</th>
+                    <th>Player</th>
+                    <th>Player Choice</th>
+                    <th>Computer Choice</th>
+                    <th>Winner</th>
+                </tr>
+            </thead>
+            <tbody id = "historyBody">
+                
+            </tbody>
+        </table>
+
+    </main>
+</body>
+</html>
